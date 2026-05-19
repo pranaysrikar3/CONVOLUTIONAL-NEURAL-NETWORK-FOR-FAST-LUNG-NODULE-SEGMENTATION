@@ -1,4 +1,5 @@
 
+# CONVOLUTIONAL-NEURAL-NETWORK-FOR-FAST-LUNG-NODULE-SEGMENTATION
 
 Achieved an accuracy of 93 % on Luna-16 dataset .
 
@@ -59,4 +60,4 @@ The detection of lung cancer stands as a critical global health priority, emphas
 
 ![Testing Results](https://github.com/abhikrm0102/Lung-Nodules-Detection-and-Classification-using-UNet-DenseNet/assets/153391038/4fb45f12-7f7d-479e-8f96-cd2c0b1c7c58)
 
-# CONVOLUTIONAL-NEURAL-NETWORK-FOR-FAST-LUNG-NODULE-SEGMENTATION
+
